@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Sanctuaire MTL | Home</title>
+    <!-- Link to Styles folder -->
+    <link rel="stylesheet" href="Styles/Styles.css">
+</head>
+<body class="en">
+
+    <div class="lang-toggle" onclick="toggleLanguage()">
+        <span id="lang-btn-text">FR</span>
+    </div>
+
+    <div class="page" id="page-logo">
+        <div class="logo-container">
+            <!-- Your SVG Logo is here -->
+            <svg viewBox="0 0 200 200">
+                <defs>
+                    <pattern id="dots" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+                        <circle fill="white" cx="2" cy="2" r="0.6"></circle>
+                    </pattern>
+                </defs>
+                <circle cx="100" cy="100" r="95" stroke-width="1.5"></circle>
+                <polygon points="100,5 182,52.5 182,147.5 100,195 18,147.5 18,52.5" stroke-width="1" stroke-dasharray="2, 3"></polygon>
+                <circle cx="100" cy="100" r="48" class="dotted"></circle>
+                <circle cx="100" cy="52" r="48"></circle>
+                <circle cx="100" cy="148" r="48"></circle>
+                <circle cx="58.4" cy="76" r="48"></circle>
+                <circle cx="58.4" cy="124" r="48"></circle>
+                <circle cx="141.6" cy="76" r="48"></circle>
+                <circle cx="141.6" cy="124" r="48"></circle>
+                <line x1="100" y1="5" x2="100" y2="195" stroke-dasharray="2, 3"></line>
+                <line x1="18" y1="52.5" x2="182" y2="147.5" stroke-dasharray="2, 3"></line>
+                <line x1="18" y1="147.5" x2="182" y2="52.5" stroke-dasharray="2, 3"></line>
+            </svg>
+        </div>
+
+        <!-- LINK TO MENU: Goes into the Pages folder -->
+        <a href="Pages/menu.html" class="enter-btn">
+            <span class="lang-en">Enter</span>
+            <span class="lang-fr">Entrer</span>
+        </a>
+    </div>
+
+    <!-- Link to Script folder -->
+    <script src="Script/index.js"></script>
+</body>
+</html>
